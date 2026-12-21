@@ -1,0 +1,14 @@
+.gradle
+build/
+bin/
+.idea
+*.iml
+out/
+.DS_Store
+**/.DS_Store
+
+### Secrets ###
+.env
+*.env
+application-local.*
+application-prod.*
