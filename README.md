@@ -10,7 +10,7 @@ Java, Spring Boot, Spring Data JPA, MySQL, Redis, WebSocket(STOMP), JWT, OAuth2(
 ## 담당 내용
 
 ### 1. AI 기반 혼밥 매칭 (`aimatch`)
-- 매칭 시도(Attempt)와 상태(MatchingStatus) 관리, 매칭 실패 처리와 재매칭 기능
+- 매칭 시도(Attempt)와 매칭 상태(대기·성사·취소·만료) 관리
 - AI 서버 호출 클라이언트(`AiClient`)와 추천 요청/응답 DTO
 - 만료된 매칭을 정리하는 스케줄러(`MatchingCleanupScheduler`)
 - 매칭 전용 DB와 코어 DB를 분리한 멀티 DataSource 설정
