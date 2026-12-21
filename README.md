@@ -29,7 +29,7 @@ Java, Spring Boot, Spring Data JPA, MySQL, Redis, WebSocket(STOMP), JWT, OAuth2(
 - 상점·메뉴 도메인 엔티티와 등록 기능의 초기 구현(이후 팀원이 확장)
 
 ## 개발 방식
-일부 기능은 AI 코딩 도구(Claude Code)의 도움을 받아 구현했으며, 구조와 동작은 직접 검토했습니다.
+구현은 대부분 AI 코딩 도구(Claude Code)와 함께 진행했으며, 구조와 동작은 직접 검토했습니다.
 
 ## 실행 시 환경 변수
 비밀 값과 서버 주소는 저장소에 포함하지 않았습니다.
